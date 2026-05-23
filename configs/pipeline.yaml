@@ -1,0 +1,23 @@
+project:
+  name: matrisk-ai
+  version: "1.0.0"
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+models:
+  material_targets:
+    - formation_energy_per_atom_eV
+    - bulk_modulus_GPa
+    - shear_modulus_GPa
+    - poisson_ratio
+  ridge_alpha: 5.0
+finance:
+  transaction_cost_bps: 10
+  backtest_forward_days: 21
+infrastructure:
+  pd_horizon_years: 5
+insurance:
+  simulation_paths: 5000
+dashboard:
+  framework: streamlit
+

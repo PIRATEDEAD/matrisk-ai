@@ -1,0 +1,7 @@
+dataset,file,rows,columns,size_mb
+materials,DS1_material_properties_5500.csv,5500,18,0.584
+commodities,DS2_commodity_prices_10yr.csv,22952,24,5.14
+bridges,DS3_infrastructure_bridges_5000.csv,5000,24,0.76
+crossdomain,DS4_crossdomain_features_daily.csv,22952,12,1.831
+element_prices,DS5_element_prices_monthly.csv,5280,5,0.17
+failures,DS6_historical_failures_2000.csv,2000,18,0.281

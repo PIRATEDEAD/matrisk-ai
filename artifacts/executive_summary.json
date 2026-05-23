@@ -1,0 +1,84 @@
+{
+  "datasets": [
+    {
+      "dataset": "materials",
+      "file": "DS1_material_properties_5500.csv",
+      "rows": 5500,
+      "columns": 18,
+      "size_mb": 0.584
+    },
+    {
+      "dataset": "commodities",
+      "file": "DS2_commodity_prices_10yr.csv",
+      "rows": 22952,
+      "columns": 24,
+      "size_mb": 5.14
+    },
+    {
+      "dataset": "bridges",
+      "file": "DS3_infrastructure_bridges_5000.csv",
+      "rows": 5000,
+      "columns": 24,
+      "size_mb": 0.76
+    },
+    {
+      "dataset": "crossdomain",
+      "file": "DS4_crossdomain_features_daily.csv",
+      "rows": 22952,
+      "columns": 12,
+      "size_mb": 1.831
+    },
+    {
+      "dataset": "element_prices",
+      "file": "DS5_element_prices_monthly.csv",
+      "rows": 5280,
+      "columns": 5,
+      "size_mb": 0.17
+    },
+    {
+      "dataset": "failures",
+      "file": "DS6_historical_failures_2000.csv",
+      "rows": 2000,
+      "columns": 18,
+      "size_mb": 0.281
+    }
+  ],
+  "material_physics_pass_rate_min": 0.9329090909090908,
+  "commodity_best_variant": {
+    "variant": "D_full_model",
+    "sharpe": 0.1677509589405031,
+    "hit_rate": 0.5216818820224719,
+    "max_drawdown": -1.0,
+    "total_return": -0.9918911222029538
+  },
+  "sharpe_bootstrap_full_vs_traditional": {
+    "mean_diff": 0.005833119197371435,
+    "ci_low": -0.024812980223710097,
+    "ci_high": 0.03721076648796911
+  },
+  "credit_summary": {
+    "assets": 5000,
+    "total_ead_M": 1876.84,
+    "expected_loss_M": 18.51165078529654,
+    "weighted_pd_5y": 0.07519805000143523,
+    "high_risk_assets": 3
+  },
+  "catastrophe_summary": {
+    "lambda_events_per_year": 105.26315789473684,
+    "expected_loss_USD": 56513280.1366,
+    "var_995_USD": 91347533.55,
+    "tvar_995_USD": 96382546.72
+  },
+  "top_green_bond_candidate": {
+    "commodity": "Aluminium",
+    "virgin_carbon": 12.00168351341931,
+    "recycled_carbon": 0.6001673056814221,
+    "green_premium": 0.849073544789125,
+    "substitution_elasticity": 0.5497093063785291,
+    "mqi": 82.06378877657721,
+    "carbon_savings_pct": 0.9499930734708707,
+    "green_bond_score": 78.00982162790406,
+    "green_bond_eligible": true
+  },
+  "matrisk_lab_average_score": 842.5
+}

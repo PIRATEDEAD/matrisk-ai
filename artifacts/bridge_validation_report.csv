@@ -1,0 +1,6 @@
+check,pass_rate,failures,total
+condition_rating_range,0.999,5,5000
+remaining_not_above_original,1.0,0,5000
+corrosion_nonnegative,1.0,0,5000
+loan_nonnegative,1.0,0,5000
+premium_nonnegative,1.0,0,5000

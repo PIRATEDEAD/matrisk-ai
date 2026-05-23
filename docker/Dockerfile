@@ -1,0 +1,13 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+COPY requirements.txt pyproject.toml README.md ./
+COPY src ./src
+COPY api ./api
+COPY app ./app
+COPY data/raw ./data/raw
+RUN pip install --no-cache-dir -e .
+
+EXPOSE 8000 8501
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+

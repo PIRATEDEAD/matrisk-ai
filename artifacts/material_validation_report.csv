@@ -1,0 +1,7 @@
+check,pass_rate,failures,total
+bulk_modulus_positive,1.0,0,5500
+shear_modulus_positive,1.0,0,5500
+poisson_bounds,1.0,0,5500
+density_positive,1.0,0,5500
+stable_has_negative_formation_energy,0.9329090909090909,369,5500
+elastic_consistency_30pct,0.9996363636363637,2,5500
